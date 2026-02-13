@@ -22,7 +22,7 @@ My pinned repositories highlight practical implementations of these principles.
 ## 🛠 Tools, Technologies & Frameworks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,sql,html,css,react,nodejs,express,mysql,git,github" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,sql,html,css,react,mysql,git,github" />
 </p>
 
 ---
