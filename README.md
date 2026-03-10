@@ -12,7 +12,7 @@ My pinned repositories highlight practical implementations of these principles.
   <a href="https://www.linkedin.com/in/christopher-blanco-035526333/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://chrisblanco.com">
     <img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
 </p>
